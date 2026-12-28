@@ -1,5 +1,5 @@
 import { WhatsAppIcon } from "./Icons";
-import { WA_URL } from "@/lib/playledger-data";
+import { APP_URL, WA_URL } from "@/lib/playledger-data";
 
 const lines = {
   arrow: "M4 12h16m-7-7 7 7-7 7",
@@ -63,17 +63,16 @@ export function Trial({
   plan?: string;
   compact?: boolean;
 }) {
-  const msg =
-    "Hi Haberry team, I'd like to start a 30-day free trial of PlayLedger" +
-    (plan ? " on the " + plan + " plan" : "") +
-    ".";
+  const href = plan
+    ? `${APP_URL}?plan=${encodeURIComponent(plan)}`
+    : APP_URL;
   return (
     <a
       className={compact ? "btn primary small" : "btn primary"}
-      href={"https://wa.me/918590186881?text=" + encodeURIComponent(msg)}
+      href={href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Start free trial on WhatsApp"
+      aria-label="Start free trial on PlayLedger"
     >
       Start free trial <Icon name="arrow" />
     </a>

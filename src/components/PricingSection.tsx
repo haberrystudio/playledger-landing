@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { Book, Icon } from "./UI";
-import { inr, WA_URL } from "@/lib/playledger-data";
+import { APP_URL, inr, WA_URL } from "@/lib/playledger-data";
 
 interface PlanCard {
   id: string;
@@ -194,7 +194,7 @@ const questions = [
   ],
   [
     "What does the 30-day free trial include?",
-    "You can use every feature for 30 days without a credit card. Tap Start free trial to request setup with the Haberry team on WhatsApp.",
+    "You can use every feature for 30 days without a credit card. Tap Start free trial to sign up on app.getplayledger.xyz.",
   ],
   [
     "How does the ₹3,499/year Starter launch offer work?",
@@ -335,12 +335,7 @@ export function PricingSection() {
                 {isFree ? (
                   <a
                     className="btn plan-outline"
-                    href={
-                      "https://wa.me/918590186881?text=" +
-                      encodeURIComponent(
-                        "Hi Haberry team, I'd like to start a 30-day free trial of PlayLedger."
-                      )
-                    }
+                    href={APP_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                   >

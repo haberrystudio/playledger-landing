@@ -1,3 +1,5 @@
+export const APP_URL = "https://app.getplayledger.xyz";
+
 export const WA_URL =
   "https://wa.me/918590186881?text=Hi%20Haberry%20team%2C%20I%27d%20like%20to%20book%20a%20demo%20of%20PlayLedger%20for%20my%20game%20centre.%0A%0AName%3A%0ACentre%20and%20city%3A%0ATables%2C%20consoles%20and%20PCs%3A";
 
